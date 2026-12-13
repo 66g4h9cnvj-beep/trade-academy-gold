@@ -6,6 +6,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090909">
 <title>TRADE ACADEMY GOLD</title>
+
+.visual-box{
+  background:#101010;
+  border:1px solid #554321;
+  border-radius:12px;
+  padding:13px;
+  margin:16px 0;
+  overflow:hidden;
+}
+.visual-box h3{color:var(--gold);margin:5px 0 10px}
+.visual-box svg{display:block;width:100%;height:auto}
+.visual-caption{color:#aaa;font-size:12px;line-height:1.6;margin-top:9px}
+.visual-legend{display:flex;flex-wrap:wrap;gap:12px;margin:9px 0}
+.legend-item{font-size:11px;color:#ccc}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+.visual-note{background:#211b10;border-left:3px solid var(--gold);padding:11px;margin-top:10px;font-size:12px;line-height:1.6;color:#e5dccb}
+.visual-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.visual-mini{background:#191919;border:1px solid #393020;border-radius:9px;padding:10px}
+.visual-mini b{color:var(--gold);font-size:12px}
+.visual-mini p{font-size:12px;margin:5px 0}
+@media(max-width:420px){.visual-grid{grid-template-columns:1fr}}
+
 <style>
 :root{--bg:#090909;--panel:#151515;--gold:#e2b65d;--text:#f6f0e5;--muted:#a9a092;--line:#393020;--green:#69c99a}
 *{box-sizing:border-box}
